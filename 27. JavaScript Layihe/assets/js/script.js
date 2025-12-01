@@ -22,6 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
             loginBtn.classList.remove("d-none")
             logoutBtn.classList.add("d-none")
         }
+
     }
 
 
